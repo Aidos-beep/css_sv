@@ -1,0 +1,146 @@
+
+body {
+    background-color: rgb(96, 204, 212);
+ color:rgb(28, 24, 24);
+ font-size: 16px;
+ font-weight: 600;
+ font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}   
+a {
+    color: rgb(100, 100, 155);
+    text-decoration: none;
+}
+.AVA {
+    border-radius: 28%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.50);
+    width: 250px;
+    height: 250px;
+}
+.info {
+    margin-bottom: 20px;
+    display: flex;
+}
+
+@media (max-width: 700px) {
+    .info {
+        display: block;
+        text-align: center;
+    }
+    
+}
+
+.info p {
+  color: #86898f;
+    margin: 0;
+    font-weight: bold;
+    font-style: italic;
+}
+.info-text {
+    margin-left: 40px;
+}
+.info-text h1 {
+    margin-bottom: 10px;
+}
+.container {
+    max-width: 750px;
+    margin: 0 auto;
+    background-color: #faf6f6;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: Comic Sans MS, Comic Sans, cursive;
+    font-size: 14px;
+}
+.container h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: Comic Sans MS, Comic Sans, cursive;
+}
+.social-media {
+    color: aqua;
+    background: #de4949;
+    padding: 15px;
+    border: 5px solid aqua;
+    margin: 20px;
+}
+.card {
+    background-color: #e0f7fa;
+    border: 2px solid #006064;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+.bg-yellow {
+    background-color: #fff9dc;
+}
+
+.bg-red {
+    background-color: #e5ffe7;
+}
+
+
+.form h2 {
+    text-align: center;
+}
+
+.bg-green {
+    background-color: #ffe5e5;
+}
+.card h2 {
+    margin-top: 10px;    
+}
+.list {
+    padding-left: 20px;
+}
+
+.list li {
+    color: #86898f;
+    margin-bottom: 8px;
+}
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.table td {
+   padding-bottom: 10px;
+}
+.table td:nth-child(2), .table td:nth-child(3){
+    color:#86898f ;
+}
+.form-group label {
+    display: block;
+    font-size: 12px;
+    color:#86898f ;
+}
+.form-group textarea,
+.form-group input{
+    width: 100%;
+    box-sizing: border-box;
+    border: none;
+    background: transparent;
+    border-bottom: 1px solid #86898f ;
+    color: #000;
+    padding: 15px 0 10px;
+    outline: none;
+    font-family: inherit;
+}
+.row {
+    display: flex;
+    margin-bottom: 20px;
+}
+.row > .form-group {
+    width: 50%;
+    margin-right: 20px;
+}
+.btn    {
+    background-color: rgb(96, 204, 212);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 12px;
+}
+.btn:hover {
+    opacity: 0.8;
+}
